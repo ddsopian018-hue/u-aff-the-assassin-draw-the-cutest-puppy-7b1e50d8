@@ -251,6 +251,7 @@ def draw():
     ellipse(512, 322, 66, 92, CREAM)
 
     # --- eyes: oversized, glossy ----------------------------------------------
+    # Two white gloss dots per eye (large up-left, small down-right) fake the shine.
     for ex in (415, 609):
         circle(ex, 400, 58, DARK)
         circle(ex - 18, 378, 19, WHITE)
